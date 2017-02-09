@@ -1,0 +1,17 @@
+이벤트 목록
+- [x] UpdateEvent
+- [x] InlineQueryEvent
+- [x] MessageEvent
+  - [x] SimpleMessageEvent
+  - [x] TextMessageEvent
+  - [x] StickerMessageEvent
+  - [ ] DocumentMessageEvent
+  - [ ] ImageMessageEvent
+  - [ ] VoiceMessageEvent
+  - [ ] AudioMessageEvent
+  - [ ] ContactMessageEvent
+  - [ ] VenueMessageEvent
+- [ ] CommandEvent
+- [ ] ChatPhotoSetEvent
+- [x] UserJoinEvent
+- [x] UserLeftEvent
