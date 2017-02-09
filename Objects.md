@@ -1,0 +1,37 @@
+오브젝트 목록
+- [x] User
+- [ ] UserProfilePhotos
+- [x] Chat
+  - [ ] ChatMember
+- [x] Message
+  - [x] JoinMessage
+  - [x] LeftMessage
+  - [ ] PinMessage
+  - [x] TextMessage
+  - [ ] AudioMessage
+  - [ ] DocumentMessage
+  - [x] StickerMessage
+  - [ ] VideoMessage
+  - [ ] VoiceMessage
+  - [ ] ContactMessage
+  - [ ] VenueMessage
+  - [ ] ImageMessage
+- [x] TFile(in API: File)
+  - [ ] Audio
+  - [ ] Document
+  - [x] Sticker
+  - [ ] Video
+  - [ ] Voice
+- [ ] Contact
+- [ ] Venue
+- [ ] MessageEntity
+- [ ] PhotoSize
+- [ ] Location
+- [ ] ReplyKeyboardMarkup
+- [ ] KeyboardButton
+- [ ] ReplyKeyboardRemove
+- [ ] InlineKeyboardMarkup
+- [ ] InlineKeyboardButton
+- [ ] CallbackQuery
+- [ ] ForceReply
+- [ ] ResponseParameters
